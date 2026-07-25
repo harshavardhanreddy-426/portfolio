@@ -233,9 +233,8 @@ p {
    ======================================== */
 
 .hero {
-    padding: var(--spacing-2xl) 0;
-    position: relative;
-    overflow: hidden;
+    min-height: 100vh;
+    padding: 140px 0 80px;
 }
 
 .hero .container {
@@ -292,14 +291,19 @@ p {
     align-items: center;
 }
 
-.profile-placeholder {
-    width: 300px;
-    height: 300px;
-    border-radius: var(--radius-xl);
-    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-tertiary));
-    border: 2px solid var(--color-border);
-    box-shadow: var(--shadow-lg);
+.profile-image {
+    width: 340px;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #3B82F6;
+    box-shadow: 0 20px 50px rgba(59,130,246,.35);
     animation: float 6s ease-in-out infinite;
+    transition: .3s;
+}
+
+.profile-image:hover {
+    transform: scale(1.03);
 }
 
 @keyframes float {
