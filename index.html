@@ -1,303 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Harsha Vardhan Reddy | Portfolio</title>
-  <meta name="description" content="Harsha Vardhan Reddy's personal portfolio website. Full-stack Java and React developer.">
-  <meta name="keywords" content="Harsha Vardhan Reddy, Full-Stack Developer, Java, React, Portfolio">
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
-  <script>
-    (function() {
-      emailjs.init('zIwsf6j2HFuIAt6FH');
-    })();
-  </script>
-  <style>
-    body {
-      background-color: #121212;
-      color: #ffffff;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-    }
-    nav {
-      background-color: #1a1a1a;
-      padding: 1rem 2rem;
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-    nav a {
-      color: #00bcd4;
-      margin: 0 1rem;
-      text-decoration: none;
-      font-weight: 500;
-      transition: color 0.3s;
-    }
-    nav a:hover {
-      color: #ff4081;
-    }
-    section {
-      padding: 4rem 2rem;
-    }
-    h2 {
-      text-align: center;
-      color: #00bcd4;
-      margin-bottom: 2rem;
-    }
-    .skills-wrapper {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 2rem;
-    }
-    .skill-card {
-      flex: 1 1 200px;
-      background-color: #1e1e2f;
-      padding: 1.5rem;
-      border-radius: 8px;
-      transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
-    }
-    .skill-card:hover {
-      transform: translateY(-8px);
-      box-shadow: 0 10px 20px rgba(0, 188, 212, 0.3);
-    }
-    .skill-card h3 {
-      color: #ff4081;
-      margin-bottom: 0.5rem;
-    }
-    .skill-card ul {
-      list-style: none;
-      padding: 0;
-    }
-    .skill-card ul li {
-      margin: 0.4rem 0;
-      color: #ccc;
-    }
-    .section-content {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    p, li {
-      line-height: 1.6;
-    }
-    footer {
-      text-align: center;
-      padding: 2rem;
-      background-color: #1a1a1a;
-      color: #aaa;
-    }
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      max-width: 500px;
-      margin: 2rem auto;
-    }
-    input, textarea {
-      padding: 0.75rem;
-      border: none;
-      border-radius: 5px;
-      font-size: 1rem;
-    }
-    button {
-      background-color: #00bcd4;
-      color: white;
-      padding: 0.75rem;
-      border: none;
-      border-radius: 5px;
-      font-size: 1rem;
-      cursor: pointer;
-    }
-    button:hover {
-      background-color: #0097a7;
-    }
-    .about-box, .project-box, .experience-box, .certifications-box, .resume-box {
-      background-color: #1e1e2f;
-      padding: 2rem;
-      border-radius: 8px;
-      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-      animation: fadeIn 1s ease-in-out;
-      margin-bottom: 2rem;
-    }
-    .project {
-      margin-bottom: 1.5rem;
-    }
-    .project h3,
-    .experience-box h3,
-    .certifications-box li,
-    .resume-box a {
-      color: #ff4081;
-      margin-bottom: 0.5rem;
-    }
-    .certifications-box ul {
-      padding-left: 1.5rem;
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @media (max-width: 768px) {
-      nav {
-        flex-direction: column;
-        align-items: center;
-      }
-      .skills-wrapper {
-        flex-direction: column;
-        align-items: center;
-      }
-      .skill-card {
-        width: 100%;
-        max-width: 400px;
-      }
-    }
-  </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Harsha Vardhan Reddy - Java Full Stack Developer. Building scalable applications with modern technologies.">
+    <meta name="keywords" content="Java, Full Stack Developer, Spring Boot, React, Portfolio, Web Developer">
+    <meta name="author" content="Harsha Vardhan Reddy">
+    <meta name="theme-color" content="#3B82F6">
+    <title>Harsha Vardhan Reddy - Java Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" aria-label="Page scroll progress"></div>
 
-<nav>
-  <a href="#home">Home</a>
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#projects">Projects</a>
-  <a href="#experience">Experience</a>
-  <a href="#certifications">Certifications</a>
-  <a href="#resume">Resume</a>
-  <a href="#contact">Contact</a>
-</nav>
+    <!-- Navbar -->
+    <nav class="navbar" aria-label="Main navigation">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="navbar-logo">
+                    <a href="#home" class="logo-text">HVR</a>
+                </div>
+                <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#resume" class="nav-link">Resume</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 
-<section id="home">
-  <img src="harsha.jpg" alt="Harsha Vardhan Reddy" style="width:150px; border-radius:50%; display:block; margin:0 auto 1rem;">
-  <h2>Hi, I'm Harsha Vardhan Reddy</h2>
-  <p style="text-align:center;">Aspiring Full-Stack Developer | Java & React Enthusiast</p>
-</section>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight">Harsha Vardhan Reddy</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I'm a <span class="typing-text">Java Full Stack Developer</span>
+                    </h2>
+                    <p class="hero-description">
+                        Building scalable web applications with a focus on clean code, modern architecture, and exceptional user experiences. Passionate about solving complex problems and learning cutting-edge technologies.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#resume" class="btn btn-primary">Download Resume</a>
+                        <a href="#projects" class="btn btn-secondary">View Projects</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="profile-placeholder" aria-label="Profile photo placeholder"></div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="about">
-  <h2>About Me</h2>
-  <div class="section-content about-box">
-    <p>I’m a Final-year B.Tech student passionate about full-stack development. I love building interactive and efficient web applications using Java, React, and Spring Boot. I'm also enthusiastic about exploring cloud technologies like AWS.</p>
-  </div>
-</section>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+            <p class="about-description">
+                I'm a dedicated Java Full Stack Developer with a strong foundation in building scalable, production-grade applications. With expertise in both frontend and backend technologies, I specialize in creating seamless user experiences backed by robust server-side logic. I'm committed to continuous learning and staying updated with industry best practices.
+            </p>
+            <div class="about-cards">
+                <div class="about-card">
+                    <h3 class="card-title">Education</h3>
+                    <p class="card-text">Computer Science Engineering</p>
+                    <p class="card-subtitle">Pursuing advanced certifications in cloud technologies and microservices architecture</p>
+                </div>
+                <div class="about-card">
+                    <h3 class="card-title">Current Focus</h3>
+                    <p class="card-text">Full Stack Development</p>
+                    <p class="card-subtitle">Building end-to-end solutions with Spring Boot, React, and modern deployment practices</p>
+                </div>
+                <div class="about-card">
+                    <h3 class="card-title">Career Goal</h3>
+                    <p class="card-text">Tech Lead / Architect</p>
+                    <p class="card-subtitle">Aiming to lead high-performing teams and design scalable systems</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="skills">
-  <h2>Technical Skills</h2>
-  <div class="skills-wrapper">
-    <div class="skill-card">
-      <h3>Programming Languages</h3>
-      <ul>
-        <li>Java</li>
-        <li>C</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3>Web Development</h3>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>React</li>
-        <li>Spring Boot</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3>Tools</h3>
-      <ul>
-        <li>Git</li>
-        <li>GitHub</li>
-        <li>VS Code</li>
-      </ul>
-    </div>
-    <div class="skill-card">
-      <h3>Database & Cloud</h3>
-      <ul>
-        <li>SQL</li>
-        <li>MYSQL</li>
-        <li>AWS</li>
-      </ul>
-    </div>
-  </div>
-</section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Technologies</h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Spring Boot</span>
+                        <span class="skill-tag">Hibernate</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">JPA</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Database</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Maven</span>
+                        <span class="skill-tag">IntelliJ IDEA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="projects">
-  <h2>Projects</h2>
-  <div class="section-content project-box">
-    <div class="project">
-      <h3>Portfolio Website</h3>
-      <p>This personal portfolio website is designed to highlight my full-stack development journey. Built with HTML, CSS, and JavaScript, it includes interactive sections like About, Skills, Projects, Certifications, and a downloadable resume. The site also features a working contact form powered by EmailJS and is fully responsive for mobile and desktop views.</p>
-      <p><strong>Tech Used:</strong> HTML, CSS, JavaScript</p>
-    </div>
-  </div>
-</section>
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-subtitle">My professional journey</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="experience-title">Java Full Stack Developer Intern</h3>
+                        <p class="experience-company">Data Valley</p>
+                        <p class="experience-description">
+                            Developed full-stack applications using Java, Spring Boot, and React. Implemented RESTful APIs, database optimization, and responsive UI components. Collaborated with cross-functional teams to deliver production-ready solutions.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="experience-title">Java Full Stack Trainee</h3>
+                        <p class="experience-company">Infosys Springboard</p>
+                        <p class="experience-description">
+                            Completed comprehensive training in Java programming, web development, and modern frameworks. Gained hands-on experience with Spring Boot, database design, and Agile methodologies through real-world project simulations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="experience">
-  <h2>Experience</h2>
-  <div class="section-content experience-box">
-    <h3>AWS Workshop (APSSDC)</h3>
-    <p>Gained cloud skills and deployed sample applications using AWS services.</p>
-  </div>
-    <div class="section-content experience-box">
-    <h3>Virtual Software Engineering Intern – Accenture (via Forage)</h3>
-    <p>Completed a virtual internship simulating real-world software engineering challenges within a consulting environment.</p>
-    <ul>
-      <li>Practiced Agile workflows and SDLC principles.</li>
-      <li>Improved technical documentation and solution design skills.</li>
-      <li>Gained insights into client-focused development and teamwork.</li>
-    </ul>
-    <p><strong>Duration:</strong> July 2025 | <strong>Type:</strong> Remote, Virtual Internship</p>
-  </div>
-</section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Showcasing my best work</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">Smart Expense Tracker</h3>
+                        <p class="project-description">A comprehensive expense management application with budget tracking and real-time analytics</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Java</span>
+                        <span class="tech-badge">Spring Boot</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>User Authentication</li>
+                        <li>Expense Management</li>
+                        <li>Budget Tracking</li>
+                        <li>REST APIs</li>
+                        <li>Responsive Dashboard</li>
+                    </ul>
+                    <div class="project-buttons">
+                        <a href="#" class="btn btn-small btn-primary" aria-label="View on GitHub">GitHub</a>
+                        <a href="#" class="btn btn-small btn-secondary" aria-label="View live demo">Live Demo</a>
+                    </div>
+                </div>
 
-<section id="certifications">
-  <h2>Certifications & Achievements</h2>
-  <div class="section-content certifications-box">
-    <ul>
-      <li>APSSDC AWS Cloud Foundations Workshop</li>
-      <li>Adobe Hackathon</li>
-    </ul>
-  </div>
-</section>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">CampusConnect</h3>
+                        <p class="project-description">Student collaboration portal for seamless project and task management</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Java</span>
+                        <span class="tech-badge">Spring Boot</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>User Authentication</li>
+                        <li>Project Management</li>
+                        <li>Task Tracking</li>
+                        <li>REST APIs</li>
+                        <li>Responsive UI</li>
+                    </ul>
+                    <div class="project-buttons">
+                        <a href="#" class="btn btn-small btn-primary" aria-label="View on GitHub">GitHub</a>
+                        <a href="#" class="btn btn-small btn-secondary" aria-label="View live demo">Live Demo</a>
+                    </div>
+                </div>
 
-<section id="resume">
-  <h2>Resume</h2>
-  <div class="section-content resume-box" style="text-align:center;">
-    <a href="2026resume2.pdf" download style="color:#00bcd4; text-decoration: underline;">Download Resume (PDF)</a>
-  </div>
-</section>
+                <div class="project-card">
+                    <div class="project-header">
+                        <h3 class="project-title">MediQueue</h3>
+                        <p class="project-description">Hospital queue management system with real-time appointment booking</p>
+                    </div>
+                    <div class="project-tech">
+                        <span class="tech-badge">Java</span>
+                        <span class="tech-badge">Spring Boot</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                    <ul class="project-features">
+                        <li>Appointment Booking</li>
+                        <li>JWT Authentication</li>
+                        <li>Role Management</li>
+                        <li>Real-time Queue</li>
+                        <li>Responsive Dashboard</li>
+                    </ul>
+                    <div class="project-buttons">
+                        <a href="#" class="btn btn-small btn-primary" aria-label="View on GitHub">GitHub</a>
+                        <a href="#" class="btn btn-small btn-secondary" aria-label="View live demo">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <form id="contact-form">
-    <input type="text" name="from_name" placeholder="Your Name" required>
-    <input type="email" name="reply_to" placeholder="Your Email" required>
-    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-    <button type="submit">Send Message</button>
-  </form>
-</section>
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <div class="resume-card">
+                <div class="resume-header">
+                    <h2>Download My Resume</h2>
+                    <p>Get a detailed overview of my qualifications, experience, and skills</p>
+                </div>
+                <a href="#" class="btn btn-primary btn-large" download aria-label="Download resume">
+                    Download Resume
+                </a>
+            </div>
+        </div>
+    </section>
 
-<footer>
-  <p>&copy; 2025 Harsha Vardhan Reddy. All rights reserved.</p>
-  <p>
-    <a href="https://www.linkedin.com/in/harsha-vardhan-reddy-nagireddy-9b3850293" target="_blank" style="color:#00bcd4;">LinkedIn</a> |
-    <a href="https://github.com/harshavardhanreddy-426" target="_blank" style="color:#00bcd4;">GitHub</a> |
-    <a href="mailto:nharshavardhanreddy2006@gmail.com" style="color:#00bcd4;">Email</a>
-  </p>
-</footer>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's connect and discuss opportunities</p>
+            </div>
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm" aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required aria-required="true" placeholder="Your name">
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required aria-required="true" placeholder="your@email.com">
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Your message here..."></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <a href="mailto:harsha@example.com">harsha@example.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Social Links</h3>
+                        <div class="social-links">
+                            <a href="#" aria-label="GitHub profile">GitHub</a>
+                            <a href="#" aria-label="LinkedIn profile">LinkedIn</a>
+                            <a href="#" aria-label="Twitter profile">Twitter</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script>
-  AOS.init({ duration: 1000, once: true });
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-copyright">&copy; 2024 Harsha Vardhan Reddy. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="Twitter">Twitter</a>
+                </div>
+                <button class="back-to-top" aria-label="Back to top">↑</button>
+            </div>
+        </div>
+    </footer>
 
-  document.getElementById('contact-form').addEventListener('submit', function(event) {
-    event.preventDefault();
-    emailjs.sendForm('service_25d9ax3', 'template_vjxd5bl', this)
-      .then(() => alert('Message sent successfully!'))
-      .catch(() => alert('Failed to send message. Please try again later.'));
-  });
-</script>
-
+    <script src="script.js"></script>
 </body>
 </html>
